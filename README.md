@@ -11,7 +11,7 @@ Senior AI Engineer in Los Angeles with 6+ years of software engineering experien
 - 🏢 Senior Full-Stack Engineer at **ISBX**, leading healthcare AI, telehealth and fintech builds
 - 🚀 Founder of **[KeyesCode](https://keyescode.com)**, an AI studio shipping production LLM products ([AI Receptionist](https://receptionist.keyescode.com), [DateVibes](https://datevibes.app), [Liftva](https://liftva.com))
 - 🛡️ Into AI safety in practice: guardrail pipelines, LLM-judge evals, measuring every prompt and model change
-- 🔬 Learning: reinforcement learning (PPO from raw pixels) and hardware (an 8-bit CPU, then SystemVerilog)
+- 🔬 Currently exploring: self-hosted LLMs (vLLM, Hugging Face) and multimodal AI pipelines
 - 📫 Reach me: [tanner@keyescode.com](mailto:tanner@keyescode.com)
 
 ### Skills
