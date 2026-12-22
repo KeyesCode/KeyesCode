@@ -9,7 +9,7 @@
 Senior AI Engineer in Los Angeles with 6+ years of software engineering experience and 4+ years building production LLM applications: AI agents, RAG, voice AI and evals, on full-stack TypeScript and Python. I've shipped AI products in healthcare, fintech, insurance, consumer mobile and SaaS.
 
 - 🏢 Senior Full-Stack Engineer at **ISBX**, leading healthcare AI, telehealth and fintech builds
-- 🚀 Founder of **[KeyesCode](https://keyescode.com)**, an AI studio shipping production LLM products ([AI Receptionist](https://receptionist.keyescode.com), [DateVibes](https://datevibes.app), [Liftva](https://liftva.com))
+- 🚀 Founder of **[KeyesCode](https://keyescode.com)**, an AI studio shipping production LLM products [DateVibes](https://datevibes.app), [Liftva](https://liftva.com))
 - 🛡️ Into AI safety in practice: guardrail pipelines, LLM-judge evals, measuring every prompt and model change
 - 🔬 Currently exploring: self-hosted LLMs (vLLM, Hugging Face) and multimodal AI pipelines
 - 📫 Reach me: [tanner@keyescode.com](mailto:tanner@keyescode.com)
